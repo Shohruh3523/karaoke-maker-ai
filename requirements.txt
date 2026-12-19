@@ -1,0 +1,10 @@
+numpy>=1.24
+soundfile>=0.12
+Pillow>=10.0
+faster-whisper>=1.0
+torch>=2.2
+torchaudio>=2.2
+demucs>=4.0
+certifi
+# optional, better vocal removal (install into a separate venv "sepvenv", see README):
+# audio-separator[cpu]

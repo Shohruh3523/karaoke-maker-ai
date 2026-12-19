@@ -1,0 +1,18 @@
+# songs, lyrics and results stay local
+input/*
+!input/.gitkeep
+output/
+.cache/
+# models and logos
+models/
+материалы видео/
+# environments
+venv/
+sepvenv/
+.venv/
+__pycache__/
+*.pyc
+# never commit keys
+*key*.txt
+.env
+.DS_Store
